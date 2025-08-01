@@ -1,0 +1,9 @@
+<!-- res/drawable/button_background_circle.xml -->
+<shape xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shape="oval">
+    <solid android:color="@android:color/transparent" />
+    <stroke
+        android:id="@+id/border"
+        android:width="2dp"
+        android:color="@android:color/black" />
+</shape>

@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!--    AIzaSyD1xitgqQiOk0bUcNo7adTSQgJGU8JnswU-->
+<!--    <string name="my_map_api_key">AIzaSyAHTTOxxsHeHUP29xbELGV5EgRLwGMYRbQ</string>-->
+<!--        <string name="my_map_api_key" translatable="false">AIzaSyDs3dAIRs3sjACDwkhFtmhnvP_I1gtHxjs</string>-->
+
+    <string name="map_key" translatable="false">AIzaSyAJnAmopO1v_NaS-MccHDZ4pt4_tz2tc8M</string>
+</resources>

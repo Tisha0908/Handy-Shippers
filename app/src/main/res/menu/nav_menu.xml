@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    tools:showIn = "navigation_view">
+
+    <group
+        android:checkableBehavior="single">
+
+        <item
+            android:id="@+id/nav_manage_package"
+            android:title="Manage Package" />
+        <item
+            android:id="@+id/nav_book_package"
+            android:title="Book Package Service" />
+        <item
+            android:id="@+id/nav_online_payment"
+            android:title="Online Payment" />
+        <item
+            android:id="@+id/nav_track_package"
+            android:title="Track Book Package" />
+    </group>
+
+</menu>

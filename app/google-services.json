@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "101658626679",
+    "project_id": "handy-shipping",
+    "storage_bucket": "handy-shipping.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:101658626679:android:3c00e92467f88c3a8a9472",
+        "android_client_info": {
+          "package_name": "com.example.handyshipping"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyB1H8UqMKHqjWpk7e251tu-qiqQNtZlu0w"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
